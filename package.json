@@ -1,0 +1,16 @@
+{
+  "name": "agentic-macos-webos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "serve -s .",
+    "lint": "eslint js --max-warnings=0",
+    "test": "npm run lint"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^9.1.0",
+    "serve": "^14.2.3"
+  }
+}

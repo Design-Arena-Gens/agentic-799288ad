@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MacOS WebOS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <div id="desktop" class="desktop">
+      <div class="menubar" id="menubar"></div>
+      <div class="notification-center" id="notification-center"></div>
+      <main class="desktop-area" id="desktop-area"></main>
+      <footer class="dock" id="dock"></footer>
+    </div>
+    <div id="context-menu" class="context-menu hidden"></div>
+    <div id="modal-layer"></div>
+    <template id="window-template">
+      <section class="window">
+        <header class="window-header">
+          <div class="window-controls">
+            <button class="control close" data-action="close" aria-label="Close window"></button>
+            <button class="control minimize" data-action="minimize" aria-label="Minimize window"></button>
+            <button class="control maximize" data-action="maximize" aria-label="Maximize window"></button>
+          </div>
+          <h1 class="window-title"></h1>
+          <div class="window-actions"></div>
+        </header>
+        <div class="window-body"></div>
+        <footer class="window-footer"></footer>
+      </section>
+    </template>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
